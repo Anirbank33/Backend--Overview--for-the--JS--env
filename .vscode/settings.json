@@ -1,0 +1,31 @@
+{
+    "workbench.colorCustomizations": {
+        "gitlens.trailingLineForegroundColor": "#BDAE9375",
+        "gitlens.trailingLineBackgroundColor": "#3C383640",
+        "gitlens.gutterBackgroundColor": "#282828CC",
+        "gitlens.gutterForegroundColor": "#FABD2F",
+        "gitlens.gutterUncommittedForegroundColor": "#FE8019",
+        "gitlens.lineHighlightBackgroundColor": "#FE801922",
+        "gitlens.lineHighlightOverviewRulerColor": "#FABD2F80",
+        "gitlens.openAutolinkedIssueIconColor": "#B8BB26",
+        "gitlens.closedAutolinkedIssueIconColor": "#D3869B",
+        "gitlens.unpublishedCommitIconColor": "#8EC07C",
+        "gitlens.graphLane1Color": "#FB4934",
+        "gitlens.graphLane2Color": "#FE8019",
+        "gitlens.graphLane3Color": "#FABD2F",
+        "gitlens.graphLane4Color": "#B8BB26",
+        "gitlens.graphLane5Color": "#83A598",
+        "activityBar.background": "#2E2267",
+        "titleBar.activeBackground": "#412F90",
+        "titleBar.activeForeground": "#FBFBFE",
+        "titleBar.inactiveBackground": "#2E2267",
+        "titleBar.inactiveForeground": "#FBFBFE",
+        "statusBar.background": "#2E2267",
+        "statusBar.foreground": "#FBFBFE",
+        "statusBar.debuggingBackground": "#2E2267",
+        "statusBar.debuggingForeground": "#FBFBFE",
+        "statusBar.noFolderBackground": "#2E2267",
+        "statusBar.noFolderForeground": "#FBFBFE"
+    },
+    "windowColors.baseColor": "#3a2a80"
+}
